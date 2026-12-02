@@ -1,0 +1,19 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2 effective-5.10 (swiftlang-6.2.0.19.9 clang-1700.3.19.1)
+// swift-module-flags: -target arm64-apple-ios13.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name YWXSignFoundation
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2
+import CryptoKit
+import Foundation
+import Security
+import Swift
+@_exported import YWXSignFoundation
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@_hasMissingDesignatedInitializers @objc(YWXEncryptedLogStore) final public class YWXEncryptedLogStore : ObjectiveC.NSObject {
+  @objc public static func recordSDKEvent(_ event: [Swift.String : Any])
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public static func exportSDK(_ completion: @escaping ([Swift.String : Any]?, Foundation.NSError?) -> Swift.Void)
+  #endif
+  @objc deinit
+}

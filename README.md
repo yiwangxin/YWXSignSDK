@@ -1,34 +1,30 @@
 # YWXSignSDK
-医网信医师签名sdk
 
-[![CI Status](https://img.shields.io/travis/XiaoY2017/YWXSignSDK.svg?style=flat)](https://travis-ci.org/XiaoY2017/YWXSignSDK)
-[![Version](https://img.shields.io/cocoapods/v/YWXSignSDK.svg?style=flat)](https://cocoapods.org/pods/YWXSignSDK)
-[![License](https://img.shields.io/cocoapods/l/YWXSignSDK.svg?style=flat)](https://cocoapods.org/pods/YWXSignSDK)
-[![Platform](https://img.shields.io/cocoapods/p/YWXSignSDK.svg?style=flat)](https://cocoapods.org/pods/YWXSignSDK)
+医网信医生签名 SDK **4.2.2**。支持 iOS 13.0 及以上 arm64 真机。需要 H5 的 CA 认证支持 iOS 15 及以上。
 
-## Example
+## CocoaPods 集成
 
-To run the example project, clone the repo, and run `pod install` from the Example directory first.
-
-## Requirements
-
-## Installation
-
-YWXSignSDK is available through [CocoaPods](https://cocoapods.org). To install
-it, simply add the following line to your Podfile:
+通过 Git 仓库集成时，在 Podfile 中固定发行标签。
 
 ```ruby
-pod 'YWXSignSDK'
+pod 'YWXSignSDK', :git => 'https://github.com/yiwangxin/YWXSignSDK.git', :tag => '4.2.2'
 ```
- [具体集成文档可以参看官网开发文档](https://www.51trust.com/open/html/homeList/homePage.html)
 
-## Author
+使用 `YWXBjcaSignManager` 时，在相同的 Git 仓库和标签下添加兼容子规格。
 
-XiaoY2017, yuanliwei@bjca.org.cn
+```ruby
+pod 'YWXSignSDK/YWXBjcaSignSDK', :git => 'https://github.com/yiwangxin/YWXSignSDK.git', :tag => '4.2.2'
+```
 
-## License
+也可通过 CocoaPods 官方 CDN 集成。
 
-YWXSignSDK is available under the MIT license. See the LICENSE file for more info.
+```ruby
+source 'https://cdn.cocoapods.org/'
+pod 'YWXSignSDK', '= 4.2.2'
+```
 
+初始化、接口与最新 Demo 源码见 [iOS SDK 集成文档](https://51szyx.xuqinmin.com/versions/stable-20261124/ios.html)。仓库中的历史 Example 工程对应 [4.1.2](https://github.com/yiwangxin/YWXSignSDK/tree/4.1.2)。
 
+## 许可
 
+本 SDK 以闭源二进制方式分发，适用 [商业许可](LICENSE)。

@@ -1,19 +1,44 @@
-Copyright (c) 2021 XiaoY2017 <yuanliwei@bjca.org.cn>
+# 医网信签名 SDK 商业许可协议 1.0
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+SPDX-License-Identifier: LicenseRef-SZYX-YWX-SignSDK-Proprietary-1.0
 
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
+Copyright © 2026 北京数字医信科技有限公司。保留所有权利。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-THE SOFTWARE.
+## 1. 有限授权
+
+仅在您已从北京数字医信科技有限公司或其授权主体取得有效商业授权，并持续遵守双方适用的订单、合同和服务规则时，您才获得一项非独占、不可转让、不可转授权的有限许可：在获准的厂商 ID、应用、期限、环境、额度和服务范围内，将未经修改的医网信签名 SDK 二进制制品集成到您自有的应用中，并仅将其作为该应用不可分割的一部分向最终用户分发和运行。
+
+## 2. 使用限制
+
+除非另有书面授权，您不得：
+
+- 修改、改编本 SDK，或基于本 SDK 制作衍生作品；
+- 对本 SDK 进行反向工程、反编译、反汇编，或尝试获取其源代码；
+- 将本 SDK 作为独立制品出售、出租、出借、转让、转授权或再次分发；
+- 删除、遮盖或更改本 SDK 中的版权、商标、许可或其他权利声明；
+- 绕过、破坏或规避厂商 ID、应用、额度、服务端授权及其他技术或商业控制；
+- 将本 SDK 用于未获授权的应用、主体、业务、环境或服务范围。
+
+适用法律明确禁止限制的行为，仅在该强制性法律允许的最小范围内不受前述限制；在法律允许时，您应事先书面通知北京数字医信科技有限公司。
+
+## 3. 二进制公开与服务授权
+
+本 SDK 是闭源商业软件。二进制制品可以公开、匿名下载，不表示本 SDK 已开源，也不授予任何未明确列出的权利，更不表示医网信签名服务免费开放。实际服务能力、厂商 ID、额度、计费、期限、可用环境、暂停和终止规则，以双方适用的订单、合同、服务规则及服务端授权状态为准；上述文件与本协议不一致时，以双方另行签署或确认的商业文件为准。
+
+## 4. 第三方与平台权利
+
+本协议不授予任何第三方软件、操作系统、应用商店、商标或服务的权利。SDK 制品内如包含依法需要随附的第三方声明，应以对应的第三方声明为准；第三方声明不改变本 SDK 的闭源商业属性。
+
+## 5. 保证与责任边界
+
+在适用法律允许的最大范围内，本 SDK 按现状提供。服务等级、支持范围、数据处理、赔偿责任、责任限制和争议解决，以双方适用的订单、合同和服务规则为准；本简明许可文本不扩大任何一方在上述商业文件之外的责任。
+
+## 6. 版本与联系
+
+- 许可版本：1.0
+- 许可标识：`LicenseRef-SZYX-YWX-SignSDK-Proprietary-1.0`
+- 许可公开地址：<https://www.51szyx.com/legal/ywx-sign-sdk/license/1.0>
+- 隐私与合规说明：<https://www.51szyx.com/legal/ywx-sign-sdk/privacy-and-compliance/1.0>
+- 联系邮箱：<szyx@bjca.org.cn>
+
+在上述公开页面尚未部署或不可访问时，随 SDK 制品提供的本文件是该制品所适用许可声明的完整版本。

@@ -1,0 +1,11 @@
+framework module YWXSignFoundation {
+  umbrella header "YWXSignFoundation.h"
+  export *
+
+  module * { export * }
+}
+
+module YWXSignFoundation.Swift {
+  header "YWXSignFoundation-Swift.h"
+  requires objc
+}

@@ -1,0 +1,412 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "YWXSignFoundation",
+    "printedName": "YWXSignFoundation",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "YWXSignFoundation"
+      },
+      {
+        "kind": "Import",
+        "name": "CryptoKit",
+        "printedName": "CryptoKit",
+        "declKind": "Import",
+        "moduleName": "YWXSignFoundation"
+      },
+      {
+        "kind": "Import",
+        "name": "Security",
+        "printedName": "Security",
+        "declKind": "Import",
+        "moduleName": "YWXSignFoundation"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "YWXEncryptedLogStore",
+        "printedName": "YWXEncryptedLogStore",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "recordSDKEvent",
+            "printedName": "recordSDKEvent(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@YWXSignFoundation@objc(cs)YWXEncryptedLogStore(cm)recordSDKEvent:",
+            "mangledName": "$s17YWXSignFoundation20YWXEncryptedLogStoreC14recordSDKEventyySDySSypGFZ",
+            "moduleName": "YWXSignFoundation",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "exportSDK",
+            "printedName": "exportSDK(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "([Swift.String : Any]?, Foundation.NSError?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Tuple",
+                    "printedName": "([Swift.String : Any]?, Foundation.NSError?)",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "[Swift.String : Any]?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Dictionary",
+                            "printedName": "[Swift.String : Any]",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "String",
+                                "printedName": "Swift.String",
+                                "usr": "s:SS"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "ProtocolComposition",
+                                "printedName": "Any"
+                              }
+                            ],
+                            "usr": "s:SD"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "Foundation.NSError?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "NSError",
+                            "printedName": "Foundation.NSError",
+                            "usr": "c:objc(cs)NSError"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@YWXSignFoundation@objc(cs)YWXEncryptedLogStore(cm)exportSDK:",
+            "mangledName": "$s17YWXSignFoundation20YWXEncryptedLogStoreC9exportSDKyyySDySSypGSg_So7NSErrorCSgtcFZ",
+            "moduleName": "YWXSignFoundation",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "YWXEncryptedLogStore",
+                "printedName": "YWXSignFoundation.YWXEncryptedLogStore",
+                "usr": "c:@M@YWXSignFoundation@objc(cs)YWXEncryptedLogStore"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@YWXSignFoundation@objc(cs)YWXEncryptedLogStore(im)init",
+            "mangledName": "$s17YWXSignFoundation20YWXEncryptedLogStoreCACycfc",
+            "moduleName": "YWXSignFoundation",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@YWXSignFoundation@objc(cs)YWXEncryptedLogStore",
+        "mangledName": "$s17YWXSignFoundation20YWXEncryptedLogStoreC",
+        "moduleName": "YWXSignFoundation",
+        "objc_name": "YWXEncryptedLogStore",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "hasMissingDesignatedInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/szyx\/.jenkins\/ywx-sdk-current-ios\/source\/sdk\/YWXSignSDK\/YWXSignFoundation\/YWXSignFoundation\/YWXNetwork\/YWXEncryptedLogStore.swift",
+      "kind": "StringLiteral",
+      "offset": 284,
+      "length": 27,
+      "value": "\"cn.org.bjca.ywxlog.writer\""
+    },
+    {
+      "filePath": "\/Users\/szyx\/.jenkins\/ywx-sdk-current-ios\/source\/sdk\/YWXSignSDK\/YWXSignFoundation\/YWXSignFoundation\/YWXNetwork\/YWXEncryptedLogStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 442,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/szyx\/.jenkins\/ywx-sdk-current-ios\/source\/sdk\/YWXSignSDK\/YWXSignFoundation\/YWXSignFoundation\/YWXNetwork\/YWXEncryptedLogStore.swift",
+      "kind": "BooleanLiteral",
+      "offset": 521,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/szyx\/.jenkins\/ywx-sdk-current-ios\/source\/sdk\/YWXSignSDK\/YWXSignFoundation\/YWXSignFoundation\/YWXNetwork\/YWXEncryptedLogStore.swift",
+      "kind": "Array",
+      "offset": 791,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/szyx\/.jenkins\/ywx-sdk-current-ios\/source\/sdk\/YWXSignSDK\/YWXSignFoundation\/YWXSignFoundation\/YWXNetwork\/YWXEncryptedLogStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 826,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/szyx\/.jenkins\/ywx-sdk-current-ios\/source\/sdk\/YWXSignSDK\/YWXSignFoundation\/YWXSignFoundation\/YWXNetwork\/YWXEncryptedLogStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 857,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/szyx\/.jenkins\/ywx-sdk-current-ios\/source\/sdk\/YWXSignSDK\/YWXSignFoundation\/YWXSignFoundation\/YWXNetwork\/YWXEncryptedLogStore.swift",
+      "kind": "BooleanLiteral",
+      "offset": 889,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/szyx\/.jenkins\/ywx-sdk-current-ios\/source\/sdk\/YWXSignSDK\/YWXSignFoundation\/YWXSignFoundation\/YWXNetwork\/YWXEncryptedLogStore.swift",
+      "kind": "StringLiteral",
+      "offset": 1036,
+      "length": 17,
+      "value": "\"ywxlog-20261020\""
+    },
+    {
+      "filePath": "\/Users\/szyx\/.jenkins\/ywx-sdk-current-ios\/source\/sdk\/YWXSignSDK\/YWXSignFoundation\/YWXSignFoundation\/YWXNetwork\/YWXEncryptedLogStore.swift",
+      "kind": "StringLiteral",
+      "offset": 1089,
+      "length": 534,
+      "value": "\"MIIBigKCAYEAj9TgPNKFAHwvSCheR3lrpq+sYT6FkDRjbm7BXZkYDPOxsULWqkcTZlT1lfup\/Z5DfwKflf731a3ZPvY7NLxJLjWRmhLyrTacLg9f9vI21AzKkeOTH5E6AlrD9B2T\/M+sR5UcGufFSSSxF8XWBbG2ywQ8mWbHuCC98lsAJxsggPrDLk9o2PQMVuBtjLhQL8jB\/5hchGCGPUEN2VxGdfWSCcEicxCCmZM4FI7sVIh3FIzxMr9X3K\/lIbbWvXDzol1Qa3Z87q3bW9dNZA4GvqsQYJTLOecW+pJ6W0pWOWJUQTmzVO851vOsGbP0G1Dk7C9efYMnY6vI3qoqrQpg+aY\/xcVfOzrMMdMQ60s7dBc\/CIfesCwaoeONlkswLcAiGLQnFywRVKxFAaYsaCoiZIuPMDeBcyLGJcAFui07vHJVo6Y+ne703r86oryoI+GoMtj7hZs\/xGy2mafhlWU\/tFdy1aAf2ciwti+kLLxh7mQ+BJeCUK12g68P9\/St\/DHPGiTVAgMBAAE=\""
+    },
+    {
+      "filePath": "\/Users\/szyx\/.jenkins\/ywx-sdk-current-ios\/source\/sdk\/YWXSignSDK\/YWXSignFoundation\/YWXSignFoundation\/YWXNetwork\/YWXEncryptedLogStore.swift",
+      "kind": "StringLiteral",
+      "offset": 1682,
+      "length": 5,
+      "value": "\"sdk\""
+    },
+    {
+      "filePath": "\/Users\/szyx\/.jenkins\/ywx-sdk-current-ios\/source\/sdk\/YWXSignSDK\/YWXSignFoundation\/YWXSignFoundation\/YWXNetwork\/YWXEncryptedLogStore.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4809,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/szyx\/.jenkins\/ywx-sdk-current-ios\/source\/sdk\/YWXSignSDK\/YWXSignFoundation\/YWXSignFoundation\/YWXNetwork\/YWXEncryptedLogStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4948,
+      "length": 2,
+      "value": "-7"
+    },
+    {
+      "filePath": "\/Users\/szyx\/.jenkins\/ywx-sdk-current-ios\/source\/sdk\/YWXSignSDK\/YWXSignFoundation\/YWXSignFoundation\/YWXNetwork\/YWXEncryptedLogStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4953,
+      "length": 5,
+      "value": "86400"
+    },
+    {
+      "filePath": "\/Users\/szyx\/.jenkins\/ywx-sdk-current-ios\/source\/sdk\/YWXSignSDK\/YWXSignFoundation\/YWXSignFoundation\/YWXNetwork\/YWXEncryptedLogStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5115,
+      "length": 2,
+      "value": "50"
+    },
+    {
+      "filePath": "\/Users\/szyx\/.jenkins\/ywx-sdk-current-ios\/source\/sdk\/YWXSignSDK\/YWXSignFoundation\/YWXSignFoundation\/YWXNetwork\/YWXEncryptedLogStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5120,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/Users\/szyx\/.jenkins\/ywx-sdk-current-ios\/source\/sdk\/YWXSignSDK\/YWXSignFoundation\/YWXSignFoundation\/YWXNetwork\/YWXEncryptedLogStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5127,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/Users\/szyx\/.jenkins\/ywx-sdk-current-ios\/source\/sdk\/YWXSignSDK\/YWXSignFoundation\/YWXSignFoundation\/YWXNetwork\/YWXEncryptedLogStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5280,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/szyx\/.jenkins\/ywx-sdk-current-ios\/source\/sdk\/YWXSignSDK\/YWXSignFoundation\/YWXSignFoundation\/YWXNetwork\/YWXEncryptedLogStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5319,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/szyx\/.jenkins\/ywx-sdk-current-ios\/source\/sdk\/YWXSignSDK\/YWXSignFoundation\/YWXSignFoundation\/YWXNetwork\/YWXEncryptedLogStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5358,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/szyx\/.jenkins\/ywx-sdk-current-ios\/source\/sdk\/YWXSignSDK\/YWXSignFoundation\/YWXSignFoundation\/YWXNetwork\/YWXEncryptedLogStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5438,
+      "length": 1,
+      "value": "0"
+    }
+  ]
+}
